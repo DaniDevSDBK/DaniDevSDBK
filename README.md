@@ -65,9 +65,9 @@ Command-line tool to share skills, agents, plugins and hooks for Claude Code and
 <sub>Rust · CLI · Git · GitHub Actions</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://danidevsdbk.github.io/Portfolio.v2/index-en.html"><img src="https://danidevsdbk.github.io/Portfolio.v2/assets/perdura-niveles.webp" alt="A concept in Perdura with its four levels" width="100%"></a>
+<a href="https://danidevsdbk.github.io/Portfolio.v2/index-en.html"><img src="https://danidevsdbk.github.io/Portfolio.v2/assets/orbita-niveles.webp" alt="A concept in Órbita with its four levels" width="100%"></a>
 <br><br>
-<strong><a href="https://danidevsdbk.github.io/Portfolio.v2/index-en.html">Perdura</a></strong> · 1.1.0, private source
+<strong><a href="https://danidevsdbk.github.io/Portfolio.v2/index-en.html">Órbita</a></strong> · 1.1.1, private source
 <br>
 Learning app for Android and web with spaced repetition. Works offline and syncs through a folder you own, with no server.
 <br><br>
@@ -87,7 +87,7 @@ Empecé a programar en **2020–2021** y trabajo en desarrollo de software enfoc
 - **[Inventar.io](https://danidevsdbk.github.io/Inventar.io.info/)**: inventario para equipos, en uso real. La web incluye una demo pública.
 - **Orquesta** (1.0.0-rc.3): coordina agentes de programación en Windows, con aprobación humana.
 - **[AIHub](https://github.com/DaniDevSDBK/AIHub)** (1.0.0, código abierto): comparte skills y agentes mediante Git.
-- **Perdura** (1.1.0): app para aprender con repetición espaciada, sin cuenta y sin conexión.
+- **Órbita** (1.1.1): app para aprender con repetición espaciada, sin cuenta y sin conexión.
 
 </details>
 

@@ -47,14 +47,14 @@
   <rect x="2" y="2" width="876" height="416" rx="11" fill="url(#grid3en)"/>
 
   <circle cx="22" cy="20" r="4.5" fill="#ff5f56"/><circle cx="38" cy="20" r="4.5" fill="#ffbd2e"/><circle cx="54" cy="20" r="4.5" fill="#27c93f"/>
-  <text x="74" y="24" class="mono">03 · active-repos-agents-and-full-stack.canvas — AIHub · Orquesta · Perdura · .NET · Rust · TS</text>
+  <text x="74" y="24" class="mono">03 · active-repos-agents-and-full-stack.canvas — AIHub · Orquesta · Órbita · .NET · Rust · TS</text>
 
   <!-- Left: Repositories -->
   <g class="s1">
     <rect x="28" y="42" width="404" height="164" rx="9" class="card"/>
     <text x="46" y="64" class="blue">REPOSITORIES · PUBLIC &amp; PRIVATE</text>
     <text x="46" y="86" class="h3">Active builds:</text>
-    <text x="135" y="86" class="txt">Orquesta (Tauri) · Inventar.io (C#) · Perdura</text>
+    <text x="135" y="86" class="txt">Orquesta (Tauri) · Inventar.io (C#) · Órbita</text>
     <text x="46" y="110" class="h3">Other builds:</text>
     <text x="135" y="110" class="txt">Checkzy, ChronoWork, Decidex, Guildly, BotTrading</text>
     <text x="46" y="136" class="h3">Open repos:</text>
