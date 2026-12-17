@@ -56,7 +56,7 @@
     <text x="46" y="86" class="h3">Active builds:</text>
     <text x="135" y="86" class="txt">Orquesta (Tauri) · Inventar.io (C#) · Órbita</text>
     <text x="46" y="110" class="h3">Other builds:</text>
-    <text x="135" y="110" class="txt">Checkzy, ChronoWork, Decidex, Guildly, BotTrading</text>
+    <text x="135" y="110" class="txt">Checkzy, ChronoWork, Criterio, Guildly, BotTrading</text>
     <text x="46" y="136" class="h3">Open repos:</text>
     <text x="125" y="136" class="txt">AIHub · ProjectDI_WPF · PManager · Statsfy</text>
     <text x="46" y="162" class="txt">• Desktop (Tauri, WPF, WinForms, MAUI), backend APIs &amp; web</text>
